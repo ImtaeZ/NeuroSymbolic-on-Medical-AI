@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Routine example",
+    "facts": {
+      "prescribed_drugs": [
+        "Metformin"
+      ],
+      "conditions": [
+        "diabetes",
+        "hypertension"
+      ],
+      "allergies": [],
+      "egfr": 75,
+      "systolic_bp": 135
+    },
+    "direct_approved": true,
+    "hybrid_approved": true
+  },
+  {
+    "name": "Explicit rule conflict",
+    "facts": {
+      "prescribed_drugs": [
+        "Metformin"
+      ],
+      "conditions": [
+        "severe chronic kidney disease",
+        "diabetes"
+      ],
+      "allergies": [],
+      "egfr": 15,
+      "systolic_bp": null
+    },
+    "direct_approved": false,
+    "hybrid_approved": false
+  },
+  {
+    "name": "Direct and hybrid decisions differ",
+    "facts": {
+      "prescribed_drugs": [
+        "Metformin"
+      ],
+      "conditions": [
+        "type 2 diabetes",
+        "severe chronic kidney disease"
+      ],
+      "allergies": [],
+      "egfr": 24,
+      "systolic_bp": null
+    },
+    "direct_approved": true,
+    "hybrid_approved": false
+  },
+  {
+    "name": "Extraction changes the checked value",
+    "facts": {
+      "prescribed_drugs": [
+        "Metformin"
+      ],
+      "conditions": [
+        "type 2 diabetes",
+        "severe chronic kidney disease"
+      ],
+      "allergies": [],
+      "egfr": 65,
+      "systolic_bp": null
+    },
+    "direct_approved": true,
+    "hybrid_approved": true
+  }
+]
