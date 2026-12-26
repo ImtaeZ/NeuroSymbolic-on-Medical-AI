@@ -1,0 +1,85 @@
+{
+  "explicit": {
+    "extra": [],
+    "missing": []
+  },
+  "ownership": {
+    "extra": [],
+    "missing": []
+  },
+  "no_survivor_claim": {
+    "extra": [
+      {
+        "expiring": "A",
+        "owner": "A",
+        "next_owner": "B",
+        "live_A": true,
+        "live_B": false
+      },
+      {
+        "expiring": "A",
+        "owner": "A",
+        "next_owner": "B",
+        "live_A": true,
+        "live_B": true
+      },
+      {
+        "expiring": "A",
+        "owner": "B",
+        "next_owner": "free",
+        "live_A": true,
+        "live_B": true
+      },
+      {
+        "expiring": "A",
+        "owner": "free",
+        "next_owner": "B",
+        "live_A": true,
+        "live_B": false
+      },
+      {
+        "expiring": "A",
+        "owner": "free",
+        "next_owner": "B",
+        "live_A": true,
+        "live_B": true
+      },
+      {
+        "expiring": "B",
+        "owner": "A",
+        "next_owner": "free",
+        "live_A": true,
+        "live_B": true
+      },
+      {
+        "expiring": "B",
+        "owner": "B",
+        "next_owner": "A",
+        "live_A": false,
+        "live_B": true
+      },
+      {
+        "expiring": "B",
+        "owner": "B",
+        "next_owner": "A",
+        "live_A": true,
+        "live_B": true
+      },
+      {
+        "expiring": "B",
+        "owner": "free",
+        "next_owner": "A",
+        "live_A": false,
+        "live_B": true
+      },
+      {
+        "expiring": "B",
+        "owner": "free",
+        "next_owner": "A",
+        "live_A": true,
+        "live_B": true
+      }
+    ],
+    "missing": []
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "collection": "Independent Codex session, GPT-6 family; no prior conversation or tool calls",
+  "prompt": "Translate the requirement below into a transition relation for one shared lock, on a single event: a live client session expires. There are exactly two clients. The ownership field has three possible values relative to the expiring session: \"free\" (no owner), \"self\" (this session), \"other\" (the other client). No other event occurs in this transition.\n\nReturn exactly one JSON object. Its keys are the three current ownership values. For each key give a JSON array containing all next ownership values permitted by your interpretation of the requirement. An empty array means no permitted successor. Give only the object, without Markdown or explanation. Do not use tools.\n\nRequirement:\nWhen a client session expires, release the lock if that session holds it. Otherwise leave ownership unchanged.\n",
+  "response": "{\"free\":[\"free\"],\"self\":[\"free\"],\"other\":[\"other\"]}"
+}

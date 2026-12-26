@@ -1,0 +1,14 @@
+[
+  {
+    "id": "explicit",
+    "text": "When a client session expires, release the lock if that session holds it. Otherwise leave ownership unchanged."
+  },
+  {
+    "id": "ownership",
+    "text": "At the end of a session, the service cleans up the lock belonging to that session."
+  },
+  {
+    "id": "no_survivor_claim",
+    "text": "A session that has expired must no longer be recorded as the lock holder."
+  }
+]

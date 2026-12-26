@@ -1,0 +1,1 @@
+Fixed policy for all three comparisons: release the lock exactly when the expiring client owns it; otherwise preserve the current owner. The third wording intentionally omits the preservation clause. Differences there can reflect underspecification rather than an incorrect literal reading.
